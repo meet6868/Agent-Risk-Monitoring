@@ -12,7 +12,6 @@ needed almost as safe as always checking, with far fewer checks?
 
 - `docs/Catalysts.pdf` — the proposal
 - `docs/How_Our_Project_Works.pdf` — plain-language guide
-- `docs/PLAN.md` — step-by-step work plan
 - `docs/STRUCTURE.md` — where every file lives
 - `docs/DATASET.md` — data sources, cleaning, labels
 
